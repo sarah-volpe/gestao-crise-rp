@@ -1,7 +1,7 @@
 {
   "caso": "tania_bulhoes",
   "provider": "manual",
-  "modelo": "claude-opus-5-5_provisorio",
+  "modelo": "claude-opus-5-5",
   "prompt": "metodologia/prompts_gerados/tania_bulhoes_analise.md",
   "prompt_sha256": "e8c772416b6ea0ea2905ac3b64b11145ee6fae41b9ee222dac209314541e58f7",
   "tamanho_lote": 50,
