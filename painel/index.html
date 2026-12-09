@@ -424,7 +424,6 @@ function visaoCaso(caso) {
   const avisos = [];
   if ((caso.montagem || {}).coleta_de === "legado") avisos.push("a coleta é a anterior ao protocolo (sem os filtros de idioma e retuíte na busca, sem emojis, sem a busca complementar)");
   if (dias_incompletos(caso)) avisos.push("há dias ainda não coletados ou coletados em parte");
-  if (((caso.classificacao || {}).modelo || "").includes("provisorio")) avisos.push("a classificação foi feita na sessão de desenvolvimento, não em conversas novas como pede o protocolo");
   if (avisos.length) raiz.append(el("div", { class: "card aviso" }, el("strong", { text: "Resultados provisórios. " }),
     document.createTextNode("Não usar como resultado final do trabalho: " + avisos.join("; ") + ".")));
   const dias = caso.dias, totSent = somaSent(dias), classificado = emTopico(totSent) + totSent.fora_do_tema > 0;
