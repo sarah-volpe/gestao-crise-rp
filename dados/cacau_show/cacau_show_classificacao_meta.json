@@ -1,7 +1,7 @@
 {
   "caso": "cacau_show",
   "provider": "manual",
-  "modelo": "claude-opus-5-5_provisorio",
+  "modelo": "claude-opus-5-5",
   "prompt": "metodologia/prompts_gerados/cacau_show_analise.md",
   "prompt_sha256": "91af8d5d557865813ed5342a602501798883d1700f822b8421100566b876b977",
   "tamanho_lote": 50,
