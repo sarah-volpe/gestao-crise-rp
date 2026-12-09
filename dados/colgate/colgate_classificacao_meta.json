@@ -1,7 +1,7 @@
 {
   "caso": "colgate",
   "provider": "manual",
-  "modelo": "claude-opus-5-5_provisorio",
+  "modelo": "claude-opus-5-5",
   "prompt": "metodologia/prompts_gerados/colgate_analise.md",
   "prompt_sha256": "484d6a43b500e5bb78cf819c39b74ee9bee65d3556940660c50b1f3b00f74eab",
   "tamanho_lote": 50,
