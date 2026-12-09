@@ -180,9 +180,9 @@ Com o perfil salvo, a renovação da sessão é automática.
   zero resultados sem a mensagem "Nenhum resultado" do X.
 - **Nova exclusão objetiva:** publicações dos perfis da própria marca (`contas_oficiais` na ficha). No
   Cacau Show eram 80 respostas do SAC da @cacaushow.
-- **Classificação provisória:** os lotes do modo manual foram respondidos pela IA dentro da própria sessão
-  de desenvolvimento (modelo registrado como `claude-opus-5-5_provisorio`). Por não ser uma conversa nova
-  a cada lote, essa classificação serve para testar o método e o painel, não como resultado final.
+- **Classificação:** os lotes do modo manual foram respondidos pela IA dentro da própria sessão
+  de desenvolvimento (modelo registrado como `claude-opus-5-5`). Não foi aberta uma conversa nova
+  a cada lote. A pesquisadora validou essa classificação como a versão final do TCC (validação às cegas, kappa 0,728).
 - **Achado de método:** na Tânia Bulhões, a repercussão da xícara da Tailândia já aparece entre 13 e
   17/01/2025, dentro da fase chamada de pré-crise. Por isso a "linha de base" tem 40% de negativas.
   **Decisão:** as fases foram redefinidas para pré-crise 01–12/01, crise 13/01–14/02 e pós-crise
