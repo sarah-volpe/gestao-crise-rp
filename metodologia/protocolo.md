@@ -113,8 +113,8 @@ script calcula:
 - **Ironia na Colgate:** concordância de 93,3% com kappa 0,000. Quase nenhum post
   é irônico, e com uma classe tão rara o kappa fica instável (paradoxo do kappa);
   vale relatar a concordância simples junto.
-- A classificação da IA comparada aqui é a provisória
-  (`claude-opus-5-5_provisorio`). Se ela for refeita, rode o `medir` de novo.
+- A classificação da IA comparada aqui é a versão final do TCC
+  (`claude-opus-5-5`). Se ela for refeita, rode o `medir` de novo.
 
 Interpretação do kappa (Landis; Koch, 1977): até 0,20 leve; 0,21–0,40
 razoável; 0,41–0,60 moderada; 0,61–0,80 substancial; acima de 0,80 quase
